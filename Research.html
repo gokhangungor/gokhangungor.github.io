@@ -3,8 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Research | Dr. Gökhan Güngör</title>
+<title>Research | Dr. Gokhan Gungor</title>
 <link rel="stylesheet" href="style.css">
+<style>
+.robotics-heading {margin-top:18px}
+.robot-research {display:grid;grid-template-columns:220px minmax(0,1fr);align-items:center;gap:24px;padding:22px 0;border-bottom:1px solid #dbe2e9}
+.research-photo {position:relative;aspect-ratio:4/3;border:1px dashed #bacbd8;background:#f5f8fa;border-radius:6px;overflow:hidden}
+.research-photo img {width:100%;height:100%;object-fit:contain;position:absolute;inset:0}
+.research-photo img[hidden] {display:none}
+.robot-research h3 {color:#183f61}
+@media(max-width:650px){.robot-research{grid-template-columns:1fr;gap:14px}.research-photo{width:100%;max-width:300px}}
+</style>
 </head>
 <body>
 <header><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="Research.html" aria-current="page">Research</a><a href="Publications.html">Publications</a><a href="Teaching.html">Teaching</a><a href="People.html">People</a><a href="Service.html">Service</a></nav></header>
@@ -17,9 +26,43 @@
 </div>
 <div class="cards">
 <article class="card">
-<span class="tag">Robotics & rehabilitation</span>
-<h3>Cable-driven robotic systems</h3>
-<p>Mechanism design, kinematics, cable tension allocation and workspace optimization for lower-limb rehabilitation.</p>
+<h2 class="robotics-heading">Robotics &amp; Autonomous Systems</h2>
+<div class="robot-research">
+    <div class="research-photo">
+        <img src="cable_driven_robots.jpg" alt="Cable-Driven &amp; Rehabilitation Robots" onerror="this.hidden=true">
+    </div>
+    <div>
+        <h3>Cable-Driven &amp; Rehabilitation Robots</h3>
+        <p>Mechanism design, kinematics, dynamics, tension allocation, and design optimization of cable-driven robotic systems for rehabilitation and human-centered applications.</p>
+    </div>
+</div>
+<div class="robot-research">
+    <div class="research-photo">
+        <img src="modular_robots.jpg" alt="Modular and Reconfigurable Robots" onerror="this.hidden=true">
+    </div>
+    <div>
+        <h3>Modular and Reconfigurable Robots</h3>
+        <p>Modeling, hierarchical adaptive control, and reconfiguration of modular robot manipulators for flexible and adaptable robotic applications.</p>
+    </div>
+</div>
+<div class="robot-research">
+    <div class="research-photo">
+        <img src="legged_robots.jpg" alt="Legged Robots" onerror="this.hidden=true">
+    </div>
+    <div>
+        <h3>Legged Robots</h3>
+        <p>Dynamics, locomotion planning, motion control, and reinforcement learning for autonomous legged robotic systems.</p>
+    </div>
+</div>
+<div class="robot-research">
+    <div class="research-photo">
+        <img src="mobile_robots.jpg" alt="Autonomous Mobile Robots" onerror="this.hidden=true">
+    </div>
+    <div>
+        <h3>Autonomous Mobile Robots</h3>
+        <p>Autonomous navigation, motion planning, cooperative control, and multi-agent learning for mobile robotic systems.</p>
+    </div>
+</div>
 </article>
 <article class="card">
 <span class="tag">Machine learning</span>
@@ -39,6 +82,6 @@
 </div>
 </section>
 <section class="panel"><h2>Research Projects</h2><p>Explore ongoing work and research directions.</p><a href="Projects.html">View projects</a></section></main>
-<footer>© 2026 Dr. Gökhan Güngör · Karabük University</footer>
+<footer>© 2026 Dr. Gokhan Gungor · Karabuk University</footer>
 </body>
 </html>
