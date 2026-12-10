@@ -3,14 +3,68 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>People | Dr. Gökhan Güngör</title>
+<title>People | Dr. Gokhan Gungor</title>
 <link rel="stylesheet" href="style.css">
+<style>
+.student-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0 32px}
+.student-card {display:flex;align-items:center;gap:20px;padding:22px;border:1px solid #dbe2e9;border-left:4px solid #28597c;border-radius:8px;background:#f8fafb}
+.student-photo {width:110px;height:138px;flex-shrink:0;position:relative;overflow:hidden;border-radius:7px;background:#e4edf3;border:1px solid #c9d8e4;display:grid;place-items:center;font:600 28px Georgia,serif;color:#28597c}
+.student-photo img[hidden] {display:none}
+.student-photo img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.student-card h3 {color:#183f61;margin:0 0 5px}
+.student-card p {margin:0;color:#526575}
+@media(max-width:750px){.student-grid{grid-template-columns:1fr}}
+@media(max-width:380px){.student-card{gap:12px;padding:12px}.student-photo{width:75px;height:95px}}
+</style>
 </head>
 <body>
 <header><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="Research.html">Research</a><a href="Publications.html">Publications</a><a href="Teaching.html">Teaching</a><a href="People.html" aria-current="page">People</a><a href="Service.html">Service</a></nav></header>
 <main>
-<section class="panel"><h1>People</h1><h2>Research Supervision</h2><h3>Students and researchers</h3><p class="muted">Student names and supervision details will be added after confirmation.</p><h2>Research Collaborations</h2><p>Collaborative research in rehabilitation robotics, autonomous systems and multi-agent learning.</p></section>
+<section class="panel"><h1>People</h1><h2>Research Supervision</h2><h3>Current Master's Students</h3>
+<div class="student-grid">
+<article class="student-card">
+    <div class="student-photo">
+        <span aria-hidden="true">EE</span>
+        <img src="enes_elmas.jpg" alt="Enes Elmas" onerror="this.hidden=true" style="background:#e4edf3">
+    </div>
+    <div>
+        <h3>Enes Elmas</h3>
+        <p>M.Sc. Student</p>
+    </div>
+</article>
+<article class="student-card">
+    <div class="student-photo">
+        <span aria-hidden="true">DB</span>
+        <img src="dingambaye_bienvenu.jpg" alt="Dingambaye Bienvenu" onerror="this.hidden=true" style="background:#e4edf3">
+    </div>
+    <div>
+        <h3>Dingambaye Bienvenu</h3>
+        <p>M.Sc. Student</p>
+    </div>
+</article>
+<article class="student-card">
+    <div class="student-photo">
+        <span aria-hidden="true">HB</span>
+        <img src="hasnae_bounamer.jpg" alt="Hasnae Bounamer" onerror="this.hidden=true" style="background:#e4edf3">
+    </div>
+    <div>
+        <h3>Hasnae Bounamer</h3>
+        <p>M.Sc. Student</p>
+    </div>
+</article>
+<article class="student-card">
+    <div class="student-photo">
+        <span aria-hidden="true">HS</span>
+        <img src="hilal_sevgili.jpg" alt="Hilal Sevgili" onerror="this.hidden=true" style="background:#e4edf3">
+    </div>
+    <div>
+        <h3>Hilal Sevgili</h3>
+        <p>M.Sc. Student</p>
+    </div>
+</article>
+</div>
+<h2>Research Collaborations</h2><p>Collaborative research in rehabilitation robotics, autonomous systems and multi-agent learning.</p></section>
 </main>
-<footer>© 2026 Dr. Gökhan Güngör · Karabük University</footer>
+<footer>© 2026 Dr. Gokhan Gungor · Karabuk University</footer>
 </body>
 </html>
